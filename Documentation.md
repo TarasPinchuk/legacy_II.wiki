@@ -33,7 +33,7 @@
 
 ## Технологический стек
 
-- **Backend:** Python 11, Flask  
+- **Backend:** Python 3.11, Flask  
 - **Frontend:** HTML, CSS, JavaScript, Chart.js  
 - **OCR и обработка изображений:** Tesseract OCR, pytesseract, Pillow  
 - **Статистика и отчётность:** Python libs (collections, Matplotlib, openpyxl)  
